@@ -54,7 +54,7 @@ jobs:
           python -c 'import ih_muse'
 
       - name: Upload sdist
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: sdist-ih-muse
           path: dist/*.tar.gz
@@ -93,7 +93,7 @@ jobs:
           python -c 'import ih_muse'
 
       - name: Upload wheel
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: wheel-${{ matrix.package }}-${{ matrix.os }}-${{ matrix.architecture }}
           path: dist/*.whl
